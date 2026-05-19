@@ -24,8 +24,12 @@ Each section contains annotated Jupyter notebooks showing how the computational 
 - Kit McColl · [ORCID](https://orcid.org/0000-0002-7794-8276)
 - Samuel W. Coles · [ORCID](https://orcid.org/0000-0001-9722-5676)
 - Pezhman Zarabadi-Poor
-- Benjamin J. Morgan · [ORCID](https://orcid.org/0000-0
+- Benjamin J. Morgan · [ORCID](https://orcid.org/0009-0000-2755-5004)
+- M. Saiful Islam · [ORCID](https://orcid.org/0000-0002-8077-6241)
 
+## Requirements
+
+Python 3.8+, pymatgen, ase, icet, numpy, matplotlib, jupyter
 
 
 
